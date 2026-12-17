@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xouyi&bg_color=0d1117&color=1793d1&line=1793d1&point=ffa657&area=true&area_color=1793d1&hide_border=true&custom_title=commits%20%2F%20day" width="100%" alt="activity graph" />
+  <img src="https://streak-stats.demolab.com?user=xouyi&background=0d1117&border=30363d&ring=1793d1&fire=ffa657&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=1793d1&sideLabels=1793d1&dates=484f58&stroke=30363d&border_radius=12" alt="streak" />
 </p>
 
 <p align="center">
