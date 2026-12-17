@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xouyi/xouyi/output/snake.svg" alt="snake" />
+  <img src="https://raw.githubusercontent.com/xouyi/xouyi/refs/heads/output/snake.svg" alt="snake" />
 </p>
 
 <p align="center">
